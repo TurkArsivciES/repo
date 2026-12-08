@@ -1,0 +1,34 @@
+Package: com.baklavastore.app
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: TurkArsivciES
+Depends: firmware (>= 15.0)
+Filename: debs/com.baklavastore.app_1.1_iphoneos-arm64.deb
+Size: 168198
+MD5sum: 0caae271c9eb7630bd9b47b5f68a6fe6
+SHA1: 868ba956cfba297997b2b4f95047d9dbd684a63f
+SHA256: 23fa6e5689adf0ee8a741c6db0c40f061c662d4238b31b187410412454814a6b
+Section: Utilities
+Homepage: https://github.com/TurkArsivciES/BaklavaStore
+Description: App Store uygulamalarinin eski surumlerini indirir. MuffinStore tabanli.
+Author: TurkArsivciES
+Icon: file:///var/jb/Applications/BaklavaStore.app/AppIcon60x60@2x.png
+Name: BaklavaStore
+
+Package: com.baklavastore.app
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: TurkArsivciES
+Depends: firmware (>= 15.0)
+Filename: debs/com.baklavastore.app_1.1_iphoneos-arm.deb
+Size: 168134
+MD5sum: e6ae8232b46348ed853e72d43851da98
+SHA1: 2c84580b6bf33d851d3a9bc6222c2f360677896a
+SHA256: ea437f9d8c139709c382d5e3fdd83be52af4ce560006f6f0c4a140b78982de28
+Section: Utilities
+Homepage: https://github.com/TurkArsivciES/BaklavaStore
+Description: App Store uygulamalarinin eski surumlerini indirir. MuffinStore tabanli.
+Author: TurkArsivciES
+Icon: file:///Applications/BaklavaStore.app/AppIcon60x60@2x.png
+Name: BaklavaStore
+
