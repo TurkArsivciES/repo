@@ -1,16 +1,16 @@
 Origin: BaklavaStore Repo
 Label: BaklavaStore Repo
 Suite: stable
-Version: 1.1
+Version: 1.2
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: TurkArsivciES'in tweak ve uygulama deposu
 MD5Sum:
- 11e5eeb3b0fdbc2a65a288a7cce2611f 1255 Packages
- 39b8788b9e7dfa6ccbec44733256ea6e 558 Packages.gz
- 394cdb1ee1f4b372bea0373c4e16ddef 651 Packages.bz2
+ cbcf7b9e88dea4f3a8471cb22ee5f145 2666 Packages
+ 3852cc66fa1a98f6600e333b035b028d 805 Packages.gz
+ b157b017d2bf81846b0006d2e93cdd76 975 Packages.bz2
 SHA256:
- 801e9c00f4e3a6d7ace6d70ccd7a418aea5222cd4853f43d393976ddac1375f7 1255 Packages
- a55e737aabd59fd2cfea3ab915976ee2b8e57b20342137114719086f60450134 558 Packages.gz
- 6ffbdb2909c832618db7be24459f8c3baf8784a40e4b2642693e4b5cac979b7f 651 Packages.bz2
+ a395d155f5514641c95b2bf9106f47f35e97da3fd88db605ccefa7f8180bc6d2 2666 Packages
+ 4a35d462452209584c645ef041aa13c6a22767ee0168b7641622ef38eb06fcf6 805 Packages.gz
+ f8a17a599caee5e4dacdc8c644998025cf93f04125473d378ba7e60204ee9a4e 975 Packages.bz2
