@@ -100,3 +100,37 @@ Author: TurkArsivciES
 Icon: file:///var/jb/Applications/BaklavaStore.app/AppIcon60x60@2x.png
 Name: BaklavaStore
 
+Package: com.baklavastore.app
+Version: 1.4
+Architecture: iphoneos-arm
+Maintainer: TurkArsivciES
+Depends: firmware (>= 15.0)
+Filename: debs/com.baklavastore.app_1.4_iphoneos-arm.deb
+Size: 365102
+MD5sum: 4f6c1e93a33f1a707e10854929f049c1
+SHA1: b4116a24fe6b1c80a28dd2a7b30973d7b23ae181
+SHA256: e92a742310bf37a5e3cea05d494f8110b6c1c60fe0fdb4b4ea61b418d43c0377
+Section: Utilities
+Homepage: https://github.com/TurkArsivciES/BaklavaStore
+Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerini dogrudan iTunes'tan listeler (surum, build, yukleme tarihi), istedigin surumu kurar ya da IPA olarak indirir. Uygulama verilerini yedekler, satin alinanlari, favorileri ve IPA kutuphanesini sunar. Turkce ve Ingilizce. MuffinStore tabanli.
+Author: TurkArsivciES
+Icon: file:///Applications/BaklavaStore.app/AppIcon60x60@2x.png
+Name: BaklavaStore
+
+Package: com.baklavastore.app
+Version: 1.4
+Architecture: iphoneos-arm64
+Maintainer: TurkArsivciES
+Depends: firmware (>= 15.0)
+Filename: debs/com.baklavastore.app_1.4_iphoneos-arm64.deb
+Size: 365160
+MD5sum: 6a7d44d70e08ef1029239a6807b3ff76
+SHA1: de23bdaf7502cfc593288488be5b2d66a572608d
+SHA256: 292cc4be21c9b9276109167c2fbae6cb3c92fc08439e8465325c3b946d43e31c
+Section: Utilities
+Homepage: https://github.com/TurkArsivciES/BaklavaStore
+Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerini dogrudan iTunes'tan listeler (surum, build, yukleme tarihi), istedigin surumu kurar ya da IPA olarak indirir. Uygulama verilerini yedekler, satin alinanlari, favorileri ve IPA kutuphanesini sunar. Turkce ve Ingilizce. MuffinStore tabanli.
+Author: TurkArsivciES
+Icon: file:///var/jb/Applications/BaklavaStore.app/AppIcon60x60@2x.png
+Name: BaklavaStore
+
