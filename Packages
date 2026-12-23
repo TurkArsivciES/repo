@@ -168,3 +168,36 @@ Author: TurkArsivciES
 Icon: file:///Applications/BaklavaStore.app/AppIcon60x60@2x.png
 Name: BaklavaStore
 
+Package: com.baklavastore.app
+Version: 1.5
+Architecture: iphoneos-arm64
+Maintainer: TurkArsivciES
+Depends: firmware (>= 15.0)
+Filename: debs/com.baklavastore.app_1.5_iphoneos-arm64.deb
+Size: 641374
+MD5sum: 129e998c5c4d156a9b9e70de106a2449
+SHA1: b7ca519e01c6fde386aca3180288d393b7ccbb4d
+SHA256: 591f809e46b5b5e45fcf5b2ec1d8929ad93325f821746097487a57704a6679c5
+Section: Utilities
+Homepage: https://github.com/TurkArsivciES/BaklavaStore
+Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerini dogrudan iTunes'tan listeler; App Store surum gecmisi (notlar, tarihler), kod imzasi kontrolu, uyumluluk ve surum ayrintilari, guncellemeler, degerlendirme ve yorumlar. Istedigin surumu kurar ya da IPA olarak indirir. Yedekleme, satin alinanlar, favoriler ve IPA kutuphanesi. Turkce, Ingilizce, Endonezce. MuffinStore tabanli.
+Author: TurkArsivciES
+Icon: file:///var/jb/Applications/BaklavaStore.app/AppIcon60x60@2x.png
+Name: BaklavaStore
+
+Package: com.baklavastore.app
+Version: 1.5
+Architecture: iphoneos-arm
+Maintainer: TurkArsivciES
+Depends: firmware (>= 15.0)
+Filename: debs/com.baklavastore.app_1.5_iphoneos-arm.deb
+Size: 641326
+MD5sum: b07020160eda138af9fac99879e82e4f
+SHA1: 9d21a3f686cbb7968e62ea990b74e5af798b892c
+SHA256: e29c157beeb5c2937c549d7b4fcefa6ceeb9295c460f25529fda29226f259e64
+Section: Utilities
+Homepage: https://github.com/TurkArsivciES/BaklavaStore
+Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerini dogrudan iTunes'tan listeler; App Store surum gecmisi (notlar, tarihler), kod imzasi kontrolu, uyumluluk ve surum ayrintilari, guncellemeler, degerlendirme ve yorumlar. Istedigin surumu kurar ya da IPA olarak indirir. Yedekleme, satin alinanlar, favoriler ve IPA kutuphanesi. Turkce, Ingilizce, Endonezce. MuffinStore tabanli.
+Author: TurkArsivciES
+Icon: file:///Applications/BaklavaStore.app/AppIcon60x60@2x.png
+Name: BaklavaStore
