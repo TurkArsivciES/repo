@@ -201,3 +201,39 @@ Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerin
 Author: TurkArsivciES
 Icon: file:///Applications/BaklavaStore.app/AppIcon60x60@2x.png
 Name: BaklavaStore
+
+
+Package: com.baklavastore.app
+Version: 1.6
+Architecture: iphoneos-arm64
+Maintainer: TurkArsivciES
+Depends: firmware (>= 15.0)
+Filename: debs/com.baklavastore.app_1.6_iphoneos-arm64.deb
+Size: 738386
+MD5sum: 159dc02317106a597c14974dcb6eca2a
+SHA1: c7d6f39f28d3410533bb7790f5450f4b78f601e8
+SHA256: f08bcfc4f9beb32bb4a5267ed0162f819f3172e1000410e37a963aed343aba66
+Section: Utilities
+Homepage: https://github.com/TurkArsivciES/BaklavaStore
+Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerini dogrudan iTunes'tan listeler; surum gecmisi, kod imzasi kontrolu, uyumluluk ve ayrintili surum bilgisi. AppSync Unified, installd ve App Store ile kurulum; Info.plist duzenleme; tek adimda surum dusurme; yedekleme, satin alinanlar, favoriler, IPA kutuphanesi ve cihaz oturumu bilgisi. Turkce, Ingilizce, Endonezce. MuffinStore tabanli.
+Author: TurkArsivciES
+Icon: file:///var/jb/Applications/BaklavaStore.app/AppIcon60x60@2x.png
+Name: BaklavaStore
+
+Package: com.baklavastore.app
+Version: 1.6
+Architecture: iphoneos-arm
+Maintainer: TurkArsivciES
+Depends: firmware (>= 15.0)
+Filename: debs/com.baklavastore.app_1.6_iphoneos-arm.deb
+Size: 738296
+MD5sum: cb22b92f3e67379ca35cbddc9dac4c05
+SHA1: 57f9c272e2a5df818e7e493967fc143159918baf
+SHA256: 1b0990772f85474a82529663f0ce07d915022519a2df894868bccc83f1379463
+Section: Utilities
+Homepage: https://github.com/TurkArsivciES/BaklavaStore
+Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerini dogrudan iTunes'tan listeler; surum gecmisi, kod imzasi kontrolu, uyumluluk ve ayrintili surum bilgisi. AppSync Unified, installd ve App Store ile kurulum; Info.plist duzenleme; tek adimda surum dusurme; yedekleme, satin alinanlar, favoriler, IPA kutuphanesi ve cihaz oturumu bilgisi. Turkce, Ingilizce, Endonezce. MuffinStore tabanli.
+Author: TurkArsivciES
+Icon: file:///Applications/BaklavaStore.app/AppIcon60x60@2x.png
+Name: BaklavaStore
+
