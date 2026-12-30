@@ -7,10 +7,10 @@ Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: TurkArsivciES'in tweak ve uygulama deposu
 MD5Sum:
- 52c3da2cca509ee6a7c7d2022aca82cd 11496 Packages
- 5ce6fe915e882191a6a51616e789023c 2316 Packages.gz
- 23595f686f62da0ba861959402ce8269 2553 Packages.bz2
+ 9d70c2a5890bb4705fff56a8a76877ce 12137 Packages
+ eb058815cdc5992d2d52fe071356234d 2403 Packages.gz
+ 778dfbde56a98728d62db95dfdd0353a 2675 Packages.bz2
 SHA256:
- f51689f83c00249d9ab6343e3f28a23574c7be176f9745c94020f33cebdd6d83 11496 Packages
- d08c5cb65885ab03213f1651d36c02f36acf5d359dd2f0d7e8b34fe988e0b4ce 2316 Packages.gz
- 2950ac89bf6aa62511f31be325f36ddfa5ac75d689b54a3b98121405a64f7cdd 2553 Packages.bz2
+ bd073e927a0c9bfc26c7c7d7f6ff3a44f8c3ffabe77cec3b76112f69ec3a335d 12137 Packages
+ 47e5efd8b77542da9345aa01c9fdb6b831fa8ff48ffdc5b6a42ef1e6be994edb 2403 Packages.gz
+ 0d89a7474bdc72c48acfc97f6f7e4cf399732bf36099ca22a84853ea8c3f157b 2675 Packages.bz2
