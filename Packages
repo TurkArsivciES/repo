@@ -202,6 +202,7 @@ Author: TurkArsivciES
 Icon: file:///Applications/BaklavaStore.app/AppIcon60x60@2x.png
 Name: BaklavaStore
 
+
 Package: com.baklavastore.app
 Version: 1.6
 Architecture: iphoneos-arm64
@@ -214,7 +215,7 @@ SHA1: c7d6f39f28d3410533bb7790f5450f4b78f601e8
 SHA256: f08bcfc4f9beb32bb4a5267ed0162f819f3172e1000410e37a963aed343aba66
 Section: Utilities
 Homepage: https://github.com/TurkArsivciES/BaklavaStore
-Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerini dogrudan iTunes'tan listeler; surum gecmisi, kod imzasi kontrolu, uyumluluk ve ayrintili surum bilgisi. AppSync Unified, installd ve App Store ile kurulum; Info.plist duzenleme; tek adimda surum dusurme (yedekle-kur-geri yukle); yedekleme, satin alinanlar, favoriler, IPA kutuphanesi. Turkce, Ingilizce, Endonezce. MuffinStore tabanli.
+Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerini dogrudan iTunes'tan listeler; surum gecmisi, kod imzasi kontrolu, uyumluluk ve ayrintili surum bilgisi. AppSync Unified, installd ve App Store ile kurulum; Info.plist duzenleme; tek adimda surum dusurme; yedekleme, satin alinanlar, favoriler, IPA kutuphanesi ve cihaz oturumu bilgisi. Turkce, Ingilizce, Endonezce. MuffinStore tabanli.
 Author: TurkArsivciES
 Icon: file:///var/jb/Applications/BaklavaStore.app/AppIcon60x60@2x.png
 Name: BaklavaStore
@@ -231,25 +232,8 @@ SHA1: 57f9c272e2a5df818e7e493967fc143159918baf
 SHA256: 1b0990772f85474a82529663f0ce07d915022519a2df894868bccc83f1379463
 Section: Utilities
 Homepage: https://github.com/TurkArsivciES/BaklavaStore
-Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerini dogrudan iTunes'tan listeler; surum gecmisi, kod imzasi kontrolu, uyumluluk ve ayrintili surum bilgisi. AppSync Unified, installd ve App Store ile kurulum; Info.plist duzenleme; tek adimda surum dusurme (yedekle-kur-geri yukle); yedekleme, satin alinanlar, favoriler, IPA kutuphanesi. Turkce, Ingilizce, Endonezce. MuffinStore tabanli.
+Description: iOS 15 ve ustu gerektirir. App Store uygulamalarinin tum surumlerini dogrudan iTunes'tan listeler; surum gecmisi, kod imzasi kontrolu, uyumluluk ve ayrintili surum bilgisi. AppSync Unified, installd ve App Store ile kurulum; Info.plist duzenleme; tek adimda surum dusurme; yedekleme, satin alinanlar, favoriler, IPA kutuphanesi ve cihaz oturumu bilgisi. Turkce, Ingilizce, Endonezce. MuffinStore tabanli.
 Author: TurkArsivciES
 Icon: file:///Applications/BaklavaStore.app/AppIcon60x60@2x.png
 Name: BaklavaStore
-
-Package: com.baklavastore2.app
-Version: 1.0
-Architecture: iphoneos-arm
-Maintainer: TurkArsivciES
-Depends: firmware (>= 12.0)
-Filename: debs/com.baklavastore2.app_1.0_iphoneos-arm.deb
-Size: 749730
-MD5sum: ff007e3e566aa3184856ef2e253f881a
-SHA1: 6aac74590ba1fa0cf820a37bbd9e81df2bd6a17c
-SHA256: 61222e0f58a6440ffe6b22aee3d59989bbd45b169f93d76f2ca1d6cc3ebfdc96
-Section: Utilities
-Homepage: https://github.com/TurkArsivciES/BaklavaStore
-Description: App Store uygulamalarinin eski surumlerini indirir (iOS 12 surumu). MuffinStore tabanli.
-Author: TurkArsivciES
-Icon: file:///Applications/BaklavaStore.app/AppIcon60x60@2x.png
-Name: BaklavaStore 2
 
