@@ -251,3 +251,19 @@ Description: App Store surum indirici (iOS 12 surumu)
 Author: TurkArsivciES
 Name: BaklavaStore 2
 
+Package: com.baklavastore3.app
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: TurkArsivciES
+Depends: firmware (>= 10.0)
+Filename: debs/com.baklavastore3.app_1.0_iphoneos-arm.deb
+Size: 798858
+MD5sum: 23f0d9f0ac2465471bd9228d867a7f6b
+SHA1: a8b3f3083eb12e3a7ed3d9983d90f3b04212bf7c
+SHA256: 68a9b0a731d8cedae8a82138680a112d485feb700688f61eb9a7162a984297c6
+Section: Utilities
+Homepage: https://github.com/TurkArsivciES/BaklavaStore3
+Description: iOS 10+ icin eski App Store surumlerini indirir. MuffinStore tabanli, 32-bit uygulamalar icin.
+Author: TurkArsivciES
+Icon: file:///Applications/BaklavaStore3.app/AppIcon60x60@2x.png
+Name: BaklavaStore 3
